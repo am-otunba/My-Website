@@ -72,12 +72,14 @@ export default function Hero() {
         >
           View_Projects
         </button>
-        <button 
+        <a 
+          href="/Kolawole Amosun_CV.pdf"
+          download
           className="w-full md:w-auto px-8 py-4 md:py-3 border border-white/20 font-mono text-xs tracking-widest uppercase hover:bg-white/10 transition-colors"
           style={{ clipPath: "polygon(0 0, 90% 0, 100% 30%, 100% 100%, 10% 100%, 0 70%)" }}
         >
           Download_CV
-        </button>
+        </a>
       </motion.div>
     </section>
   );

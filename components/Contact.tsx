@@ -14,11 +14,17 @@ export default function Contact() {
 
     setStatus("sending");
 
-    const response = await fetch("https://formspree.io/f/YOUR_FORMSPREE_ID", {
-      method: "POST",
-      body: data,
-      headers: { 'Accept': 'application/json' }
-    });
+   const response = await fetch("/api/contact", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    name: data.get("name"),
+    email: data.get("email"),
+    message: data.get("message"),
+  }),
+});
 
     if (response.ok) {
       setStatus("success");
